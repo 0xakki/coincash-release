@@ -1,18 +1,18 @@
 {
   "platform": "android",
-  "version_name": "0.1.48",
-  "version_code": 49,
+  "version_name": "0.1.49",
+  "version_code": 50,
   "min_version_code": 1,
   "force_update": false,
-  "download_url": "https://github.com/0xakki/coincash-release/releases/download/v0.1.48/CoinCash-0.1.48-49.apk",
-  "apk_filename": "CoinCash-0.1.48-49.apk",
-  "sha256": "abea4389e53f24f7b62f5556243427d0f55a55fae93cbd3f38985b35e8a8a4e3",
-  "release_notes": "• Perbaikan daftar Plan & Item budget yang tampil dobel\n• Item budget tidak lagi tertimpa data sync lama",
+  "download_url": "https://github.com/0xakki/coincash-release/releases/download/v0.1.49/CoinCash-0.1.49-50.apk",
+  "apk_filename": "CoinCash-0.1.49-50.apk",
+  "sha256": "29747e2e38b20e63380dc2a71d44ec3c386378f845ffa28d89c25d09c9a7d46e",
+  "release_notes": "• Peringatan sistem untuk admin: banner + notifikasi di aplikasi (mis. disk PC hampir penuh, sync backup dijeda)\n• Halaman Income Detail tersedia di web",
   "changelog": [
-    "Perbaikan daftar Plan & Item budget yang tampil dobel",
-    "Item budget tidak lagi tertimpa data sync lama"
+    "Peringatan sistem untuk admin: banner + notifikasi di aplikasi (mis. disk PC hampir penuh, sync backup dijeda)",
+    "Halaman Income Detail tersedia di web"
   ],
-  "released_at": "2026-12-08",
+  "released_at": "2026-12-19",
   "apk_available": true,
   "repository": "https://github.com/0xakki/coincash-release"
 }
