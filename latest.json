@@ -1,18 +1,19 @@
 {
   "platform": "android",
-  "version_name": "0.1.49",
-  "version_code": 50,
+  "version_name": "0.1.50",
+  "version_code": 51,
   "min_version_code": 1,
   "force_update": false,
-  "download_url": "https://github.com/0xakki/coincash-release/releases/download/v0.1.49/CoinCash-0.1.49-50.apk",
-  "apk_filename": "CoinCash-0.1.49-50.apk",
-  "sha256": "29747e2e38b20e63380dc2a71d44ec3c386378f845ffa28d89c25d09c9a7d46e",
-  "release_notes": "• Peringatan sistem untuk admin: banner + notifikasi di aplikasi (mis. disk PC hampir penuh, sync backup dijeda)\n• Halaman Income Detail tersedia di web",
+  "download_url": "https://github.com/0xakki/coincash-release/releases/download/v0.1.50/CoinCash-0.1.50-51.apk",
+  "apk_filename": "CoinCash-0.1.50-51.apk",
+  "sha256": "dfc8f1fb0c9aafd2481ca54f81977742a9e1a170d181b20ba723a339c056e063",
+  "release_notes": "• Pasar hari ini kini menampilkan kurs USD/IDR, harga BTC, dan Fear & Greed asli (bukan angka contoh)\n• Mode sembunyikan saldo kini menutup semua nominal di seluruh halaman (Cashflow, Budget, dll.)\n• Email tidak lagi ditampilkan di kartu profil menu Lainnya",
   "changelog": [
-    "Peringatan sistem untuk admin: banner + notifikasi di aplikasi (mis. disk PC hampir penuh, sync backup dijeda)",
-    "Halaman Income Detail tersedia di web"
+    "Pasar hari ini kini menampilkan kurs USD/IDR, harga BTC, dan Fear & Greed asli (bukan angka contoh)",
+    "Mode sembunyikan saldo kini menutup semua nominal di seluruh halaman (Cashflow, Budget, dll.)",
+    "Email tidak lagi ditampilkan di kartu profil menu Lainnya"
   ],
-  "released_at": "2026-12-19",
+  "released_at": "2026-12-21",
   "apk_available": true,
   "repository": "https://github.com/0xakki/coincash-release"
 }
